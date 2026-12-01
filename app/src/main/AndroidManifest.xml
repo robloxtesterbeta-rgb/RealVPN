@@ -10,7 +10,7 @@
         android:icon="@android:drawable/ic_menu_manage"
         android:label="Real? VPN"
         android:supportsRtl="true"
-        android:theme="@style/Theme.AppCompat.NoActionBar">
+        android:theme="@android:style/Theme.Material.NoActionBar">
 
         <activity
             android:name=".MainActivity"
